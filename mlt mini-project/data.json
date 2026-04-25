@@ -1,0 +1,8 @@
+[
+  {"attendance": 85, "study_hours": 4, "assignments": 90, "score": 88},
+  {"attendance": 70, "study_hours": 2, "assignments": 60, "score": 65},
+  {"attendance": 95, "study_hours": 6, "assignments": 95, "score": 92},
+  {"attendance": 60, "study_hours": 1, "assignments": 50, "score": 55},
+  {"attendance": 80, "study_hours": 3, "assignments": 75, "score": 78},
+  {"attendance": 90, "study_hours": 5, "assignments": 85, "score": 89}
+]
